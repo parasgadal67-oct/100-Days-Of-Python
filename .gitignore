@@ -181,3 +181,6 @@ cython_debug/
 .cursorindexingignore
 # Bank app data (customer accounts – never upload)
 accounts.json
+__pycache__/
+.pytest_cache/
+.vscode/
